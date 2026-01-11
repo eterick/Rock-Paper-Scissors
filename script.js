@@ -31,21 +31,29 @@ let choiceFormatted = choice.toLowerCase();
     }
 }
 
+
+
+
+
+
+    const humanChoice = getHumanChoice();
+    const computerChoice = getComputerChoice();
+
+
+function playGame(){
+
 var humanScore = 0;
 var computerScore = 0;
 
 function playRound(humanChoice, computerChoice){
 
-
      if (humanChoice === computerChoice){
         return "DRAW";
      }
-
      else if (humanChoice === "rock" && computerChoice === "scissors"){
         humanScore++;
         return "YOU, WIN";
      }
-
      else if (humanChoice === "paper" && computerChoice === "rock"){
         humanScore++;
         return "YOU, WIN";
@@ -55,15 +63,31 @@ function playRound(humanChoice, computerChoice){
         return "YOU, WIN";
      }
      else {
-        computerScore++
+        computerScore++;
         return "YOU, LOST";
      }
+    
+    }
+     console.log("round 1");
+    playRound(getHumanChoice(), getComputerChoice());
+     console.log(computerScore);
+     console.log(humanScore);
+     console.log("round 2");
+    playRound(getHumanChoice(), getComputerChoice());
+     console.log(computerScore);
+     console.log(humanScore);
+     console.log("round 3");
+    playRound(getHumanChoice(), getComputerChoice());
+     console.log(computerScore);
+     console.log(humanScore);
+     console.log("round 4");
+    playRound(getHumanChoice(), getComputerChoice());
+     console.log(computerScore);
+     console.log(humanScore);
+     console.log("round 5");
+    playRound(getHumanChoice(), getComputerChoice());
 
+    console.log("FINAL SCORE: Human: " + humanScore + " vs Computer: " + computerScore);
 }
 
-    const humanChoice = getHumanChoice();
-    const computerChoice = getComputerChoice();
-
-    console.log(playRound(humanChoice,computerChoice));
-    console.log(computerScore);
-    console.log(humanScore);
+playGame();
