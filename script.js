@@ -42,17 +42,21 @@ function playRound(humanChoice, computerChoice){
      }
 
      else if (humanChoice === "rock" && computerChoice === "scissors"){
+        humanScore++;
         return "YOU, WIN";
      }
 
      else if (humanChoice === "paper" && computerChoice === "rock"){
+        humanScore++;
         return "YOU, WIN";
      }
      else if (humanChoice === "scissors" && computerChoice === "paper"){
+        humanScore++;
         return "YOU, WIN";
      }
      else {
-        return "YOU LOST";
+        computerScore++
+        return "YOU, LOST";
      }
 
 }
@@ -60,6 +64,6 @@ function playRound(humanChoice, computerChoice){
     const humanChoice = getHumanChoice();
     const computerChoice = getComputerChoice();
 
-    console.log(playRound(humanChoice, computerChoice));
-    
-    console.log(computerChoice);
+    console.log(playRound(humanChoice,computerChoice));
+    console.log(computerScore);
+    console.log(humanScore);
